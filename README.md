@@ -212,6 +212,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3838-weighted-word-mapping](https://github.com/ARITRA2004/Leetcode/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3853-merge-close-characters](https://github.com/ARITRA2004/Leetcode/tree/main/3853-merge-close-characters/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/ARITRA2004/Leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/ARITRA2004/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -248,6 +249,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3871-count-commas-in-range-ii](https://github.com/ARITRA2004/Leetcode/tree/main/3871-count-commas-in-range-ii/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/ARITRA2004/Leetcode/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/ARITRA2004/Leetcode/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/ARITRA2004/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -375,6 +377,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3838-weighted-word-mapping](https://github.com/ARITRA2004/Leetcode/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/ARITRA2004/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3853-merge-close-characters](https://github.com/ARITRA2004/Leetcode/tree/main/3853-merge-close-characters/) | Medium |
+| [3894-traffic-signal-color](https://github.com/ARITRA2004/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
